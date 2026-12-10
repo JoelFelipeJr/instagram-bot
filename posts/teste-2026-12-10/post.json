@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "theme": {"bg": "#0f172a", "accent": "#38bdf8", "fg": "#f8fafc"},
+  "slides": [
+    {
+      "tag": "Teste",
+      "title": "Postagem de teste do bot",
+      "body": "Este carrossel serve só para validar o fluxo de publicação automática.\nPode ignorar.",
+      "source": "Bot de testes"
+    },
+    {
+      "tag": "Teste",
+      "title": "Tudo funcionando",
+      "body": "Se você está vendo este slide, a renderização e o envio deram certo.",
+      "source": "Bot de testes"
+    }
+  ],
+  "caption": "Postagem de teste do bot de publicação automática. Pode ignorar.\n\n#teste"
+}
