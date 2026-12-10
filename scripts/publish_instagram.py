@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Publica um carrossel (pasta com slide-XX.png e post.json) no Instagram.
 
-Usa a Instagram API with Instagram Login (não exige Página do Facebook).
+Usa a API do Instagram com o token do Login do Facebook para Empresas
+(token de usuário do sistema, começa com EAA, não expira). Esse token vale em
+graph.facebook.com. Para um token do Login do Instagram (começa com IGAA),
+defina GRAPH_HOST=https://graph.instagram.com.
 
 Uso:
     python scripts/publish_instagram.py posts/AAAA-MM-DD-HHMM --dry-run
@@ -13,6 +16,7 @@ Variáveis de ambiente (nunca grave no repositório):
     PUBLIC_BASE_URL   URL pública da raiz do repositório de arquivos,
                       ex.: https://raw.githubusercontent.com/ORG/REPO/main
     GRAPH_VERSION     opcional; padrão v23.0 (confirme a versão atual na documentação)
+    GRAPH_HOST        opcional; padrão https://graph.facebook.com
 
 Se existir um arquivo PAUSE na raiz do repositório, nada é publicado.
 """
@@ -25,7 +29,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-HOST = "https://graph.instagram.com"
+HOST = os.environ.get("GRAPH_HOST", "https://graph.facebook.com").rstrip("/")
 VERSION = os.environ.get("GRAPH_VERSION", "v23.0")
 DRY = "--dry-run" in sys.argv
 
