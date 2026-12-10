@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "theme": {"bg": "#0f172a", "accent": "#38bdf8", "fg": "#f8fafc"},
+  "slides": [
+    {
+      "tag": "Notícia",
+      "title": "Exemplo de título curto para o slide",
+      "body": "Resumo escrito com as suas palavras, sem copiar a matéria original.",
+      "source": "Fonte: exemplo.com"
+    },
+    {
+      "tag": "Contexto",
+      "title": "Por que isso importa",
+      "body": "Explicação curta em um ou dois parágrafos.\nSegundo parágrafo, se necessário.",
+      "source": "Fonte: exemplo.com"
+    },
+    {
+      "tag": "Curiosidade",
+      "title": "Você sabia?",
+      "body": "Fato curioso que foi verificado em pelo menos duas fontes.",
+      "source": "Fonte: exemplo.com"
+    }
+  ],
+  "caption": "Resumo da notícia em tom leve. Fonte: exemplo.com\n\n#tecnologia #geek #curiosidades"
+}

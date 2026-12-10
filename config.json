@@ -1,0 +1,15 @@
+{
+  "timezone": "America/Fortaleza",
+  "language": "pt-BR",
+  "max_posts_per_run": 1,
+  "rss_sources": [
+    "https://tecnoblog.net/feed/",
+    "https://www.theverge.com/rss/index.xml",
+    "https://feeds.arstechnica.com/arstechnica/index"
+  ],
+  "theme": {
+    "bg": "#0f172a",
+    "accent": "#38bdf8",
+    "fg": "#f8fafc"
+  }
+}
